@@ -132,7 +132,7 @@ For every model:
 ### 1️⃣ Clone or Download the Project
 
 ```bash
-git clone <repo_url>
+git clone https://github.com/Krup-boop/student-burnout-predictor
 cd Student-Burnout-Predictor
 ```
 
